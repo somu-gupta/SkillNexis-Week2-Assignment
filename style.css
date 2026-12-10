@@ -1,0 +1,199 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #10172a, #182848, #263c65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    color: #ffffff;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+header h1 span {
+    color: #60a5fa;
+}
+
+header p {
+    color: #aab8d0;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.clock-card,
+.countdown-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 35px 25px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    font-size: 19px;
+    font-weight: 600;
+    color: #dbeafe;
+    margin-bottom: 25px;
+}
+
+.clock {
+    font-size: clamp(45px, 11vw, 75px);
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #ffffff;
+    text-shadow: 0 0 25px rgba(96, 165, 250, 0.35);
+    font-variant-numeric: tabular-nums;
+}
+
+.date {
+    margin-top: 15px;
+    font-size: 15px;
+    color: #aab8d0;
+}
+
+.clock-label {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 7px 15px;
+    background: rgba(96, 165, 250, 0.15);
+    color: #93c5fd;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    color: #aab8d0;
+    font-size: 13px;
+    margin-top: -15px;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #dbeafe;
+    font-size: 13px;
+}
+
+input[type="datetime-local"] {
+    width: 100%;
+    padding: 13px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: #ffffff;
+    color: #172554;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #3b82f6;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+
+.countdown {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.time-box {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 18px 5px;
+    border-radius: 12px;
+}
+
+.time-box span {
+    display: block;
+    font-size: 30px;
+    font-weight: 700;
+    color: #60a5fa;
+    font-variant-numeric: tabular-nums;
+}
+
+.time-box small {
+    display: block;
+    margin-top: 8px;
+    font-size: 11px;
+    color: #aab8d0;
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #93c5fd;
+    min-height: 20px;
+}
+
+footer {
+    color: #8da0bd;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+@media (max-width: 450px) {
+    .clock-card,
+    .countdown-card {
+        padding: 25px 15px;
+    }
+
+    .countdown {
+        gap: 7px;
+    }
+
+    .time-box span {
+        font-size: 23px;
+    }
+
+    .time-box {
+        padding: 15px 3px;
+    }
+}

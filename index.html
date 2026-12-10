@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock & Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Time<span>Zone</span></h1>
+            <p>Your time, beautifully displayed.</p>
+        </header>
+
+        <!-- Digital Clock -->
+        <section class="clock-card">
+            <h2>Current Time</h2>
+
+            <div id="clock" class="clock">00:00:00</div>
+
+            <div id="date" class="date">Loading date...</div>
+
+            <div class="clock-label">LOCAL TIME</div>
+        </section>
+
+        <!-- Countdown Timer -->
+        <section class="countdown-card">
+            <h2>Countdown Timer</h2>
+            <p class="subtitle">Count down to your special moment.</p>
+
+            <div class="input-group">
+                <label for="targetDate">Select Date & Time</label>
+                <input type="datetime-local" id="targetDate">
+            </div>
+
+            <button id="startBtn">Start Countdown</button>
+
+            <div id="countdown" class="countdown">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+            </div>
+
+            <p id="message"></p>
+        </section>
+
+        <footer>
+            <p>Designed with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
